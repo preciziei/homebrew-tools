@@ -1,8 +1,8 @@
 class Steamcompat < Formula
   desc "Manage Steam compatdata (Proton prefixes) with real game names"
   homepage "https://github.com/preciziei/steamcompat"
-  url "https://github.com/preciziei/steamcompat/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "fee9f25013108ea6d57f07194e0f23576929d4ed43bc077e09e0a71740e60b24"
+  url "https://github.com/preciziei/steamcompat/archive/refs/tags/v2.0.1.tar.gz"
+  sha256 "1309378750dbcca6655196d996c9a4d1e671bc0c48e646121c3783667ac16a66"
   license "MIT"
 
   depends_on "rust" => :build
