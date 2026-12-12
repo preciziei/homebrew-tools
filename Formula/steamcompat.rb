@@ -1,14 +1,21 @@
 class Steamcompat < Formula
   desc "Manage Steam compatdata (Proton prefixes) with real game names"
   homepage "https://github.com/preciziei/steamcompat"
-  url "https://github.com/preciziei/steamcompat/archive/refs/tags/v1.1.3.tar.gz"
-  sha256 "a69f9af9a951b2352ca9a18d6c5edad6737faa5640635aca412940574e1894b9"
+  url "https://github.com/preciziei/steamcompat/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "fee9f25013108ea6d57f07194e0f23576929d4ed43bc077e09e0a71740e60b24"
   license "MIT"
 
-  depends_on "jq"
+  depends_on "rust" => :build
+
+  on_linux do
+    depends_on "pkgconf" => :build
+    depends_on "fontconfig"
+    depends_on "libxkbcommon"
+    depends_on "wayland"
+  end
 
   def install
-    bin.install "steamcompat"
+    system "cargo", "install", *std_cargo_args
   end
 
   test do
