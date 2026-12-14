@@ -1,8 +1,8 @@
 class Prefixvault < Formula
   desc "Manage Steam compatdata (Proton prefixes) with real game names"
   homepage "https://github.com/preciziei/steamcompat"
-  url "https://github.com/preciziei/steamcompat/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "ce7e16b1fe9c976d81b18ef339487e480c660bae4af7d51a0f8af060e9bfb91e"
+  url "https://github.com/preciziei/steamcompat/archive/refs/tags/v2.1.1.tar.gz"
+  sha256 "23d91c258ea50c6243c5564526a14b1605813aa30e020d11f6e1ef757c434bd2"
   license "MIT"
 
   depends_on "pkgconf" => :build
